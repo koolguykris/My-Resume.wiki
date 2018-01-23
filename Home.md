@@ -1,2 +1,1 @@
-
-![](file:///Users/kristianchisholm/Desktop/IMG_0595.jpg)
+![](https://github.com/koolguykris/My-Resume/blob/master/IMG_0595.jpg)
